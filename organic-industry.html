@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organic Harvest - Organic Food Industry</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#f8fff5;
+    color:#333;
+}
+header{
+    background:#2e7d32;
+    color:white;
+    padding:20px;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+}
+nav ul li{
+    margin-left:20px;
+}
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(rgba(46,125,50,0.7), rgba(46,125,50,0.7)),
+    url('https://images.unsplash.com/photo-1542838132-92c53300491e') center/cover;
+    color:white;
+}
+.hero h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:20px;
+}
+.btn{
+    display:inline-block;
+    background:#ffeb3b;
+    color:#333;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+.section{
+    padding:60px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+.section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#2e7d32;
+}
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.product{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+.product img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+.product h3{
+    padding:15px;
+}
+.product p{
+    padding:0 15px 15px;
+}
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Organic Harvest</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Fresh Organic Food for Healthy Living</h1>
+    <p>Providing naturally grown fruits, vegetables, grains, and organic products directly from trusted farms.</p>
+    <a href="#" class="btn">Explore Products</a>
+</section>
+
+<section class="section">
+    <h2>Why Choose Organic?</h2>
+    <div class="features">
+        <div class="card">
+            <h3>100% Natural</h3>
+            <p>Free from harmful chemicals, pesticides, and synthetic additives.</p>
+        </div>
+        <div class="card">
+            <h3>Farm Fresh</h3>
+            <p>Directly sourced from certified organic farms for maximum freshness.</p>
+        </div>
+        <div class="card">
+            <h3>Eco-Friendly</h3>
+            <p>Sustainable farming practices that protect nature and biodiversity.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Featured Organic Products</h2>
+    <div class="products">
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1610348725531-843dff563e2c" alt="Organic Vegetables">
+            <h3>Organic Vegetables</h3>
+            <p>Fresh seasonal vegetables harvested daily from organic farms.</p>
+        </div>
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b" alt="Organic Fruits">
+            <h3>Organic Fruits</h3>
+            <p>Naturally ripened fruits rich in nutrients and flavor.</p>
+        </div>
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff" alt="Organic Grains">
+            <h3>Organic Grains</h3>
+            <p>Premium quality grains, cereals, and healthy food essentials.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>About Our Industry</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        Organic Harvest is dedicated to promoting healthy lifestyles through sustainable and environmentally friendly food production. We partner with organic farmers to deliver nutritious food products that support wellness, protect ecosystems, and encourage responsible agriculture.
+    </p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Organic Harvest. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
